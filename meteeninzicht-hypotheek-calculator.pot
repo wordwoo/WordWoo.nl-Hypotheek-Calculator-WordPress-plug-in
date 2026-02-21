@@ -1,0 +1,208 @@
+# Copyright (C) 2026 WordWoo.nl
+# This file is distributed under the same license as the WordWoo.nl Hypotheek Calculator package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WordWoo.nl Hypotheek Calculator 1.4.2\n"
+"Report-Msgid-Bugs-To: https://wordwoo.nl\n"
+"POT-Creation-Date: 2026-02-21 09:41+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+msgid "WordWoo.nl Hypotheek Calculator"
+msgstr ""
+
+msgid "Hypotheek Calculator"
+msgstr ""
+
+msgid "Met deze tool kunt u uw maandelijkse hypotheeklasten berekenen over een looptijd van 30 jaar. U kunt kiezen tussen een lineaire hypotheek of annuïteitenhypotheek en direct uw hypotheekrenteaftrek (indicatief) meenemen in het netto maandbedrag."
+msgstr ""
+
+msgid "Nauwkeurige Berekeningen"
+msgstr ""
+
+msgid "Verdeling tussen aflossing en rente per maand."
+msgstr ""
+
+msgid "Hypotheekrenteaftrek"
+msgstr ""
+
+msgid "Indicatieve berekening op basis van uw belastingschijf."
+msgstr ""
+
+msgid "Volledig Overzicht"
+msgstr ""
+
+msgid "Aflossingstabel voor de gehele looptijd."
+msgstr ""
+
+msgid "Bereken uw hypotheeklasten"
+msgstr ""
+
+msgid "Hypotheekbedrag (€)"
+msgstr ""
+
+msgid "Het totale bedrag dat u wilt lenen voor uw hypotheek"
+msgstr ""
+
+msgid "Voer het gewenste hypotheekbedrag in"
+msgstr ""
+
+msgid "Rentepercentage (%)"
+msgstr ""
+
+msgid "De jaarlijkse rente die u betaalt over uw hypotheek"
+msgstr ""
+
+msgid "Voer het actuele rentepercentage in"
+msgstr ""
+
+msgid "Aflossingsmethode"
+msgstr ""
+
+msgid "Kies tussen een lineaire hypotheek (vast aflossingsbedrag) of annuïteitenhypotheek (vast maandbedrag)"
+msgstr ""
+
+msgid "Kies uw aflossingsmethode"
+msgstr ""
+
+msgid "Lineaire hypotheek"
+msgstr ""
+
+msgid "Bij een lineaire hypotheek lost u elke maand een vast bedrag af. De rente wordt berekend over het resterende hypotheekbedrag."
+msgstr ""
+
+msgid "Annuïteitenhypotheek"
+msgstr ""
+
+msgid "Bij een annuïteitenhypotheek betaalt u elke maand hetzelfde bedrag. In het begin bestaat dit vooral uit rente."
+msgstr ""
+
+msgid "Belastingschijf 2025"
+msgstr ""
+
+msgid "Kies uw belastingschijf voor de berekening van de hypotheekrenteaftrek"
+msgstr ""
+
+msgid "Schijf 1: Tot €38.441 (36,93%)"
+msgstr ""
+
+msgid "Schijf 2: €38.441 t/m €76.817 (36,93%)"
+msgstr ""
+
+msgid "Schijf 3: Boven €76.817 (49,50%)"
+msgstr ""
+
+msgid "Selecteer uw belastingschijf voor de hypotheekrenteaftrek"
+msgstr ""
+
+msgid "Bereken uw maandlasten"
+msgstr ""
+
+msgid "Maandelijks overzicht"
+msgstr ""
+
+msgid "Voer de gegevens in en klik op "Bereken uw maandlasten""
+msgstr ""
+
+msgid "Aflossingstabel"
+msgstr ""
+
+msgid "Aflossingstabel met maandelijkse specificaties"
+msgstr ""
+
+msgid "Jaar"
+msgstr ""
+
+msgid "Maand"
+msgstr ""
+
+msgid "Maandbedrag"
+msgstr ""
+
+msgid "Aflossing"
+msgstr ""
+
+msgid "Rente"
+msgstr ""
+
+msgid "Netto maandbedrag"
+msgstr ""
+
+msgid "Resterende schuld"
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "Berekening details"
+msgstr ""
+
+msgid "Sluit modal"
+msgstr ""
+
+msgid "Ontwikkelaar"
+msgstr ""
+
+msgid "Over de ontwikkelaar"
+msgstr ""
+
+msgid "WordWoo.nl is een community voor WordPress en WooCommerce welke op basis van input van onder andere haar community plug-ins bouwt."
+msgstr ""
+
+msgid "Documentatie"
+msgstr ""
+
+msgid "Bekijk de plugin pagina op WordWoo.nl"
+msgstr ""
+
+msgid "Discussie / feedback"
+msgstr ""
+
+msgid "Ga naar het forum waar over de plugin gediscussieerd kan worden"
+msgstr ""
+
+msgid "Spring naar:"
+msgstr ""
+
+msgid "Selecteer jaar"
+msgstr ""
+
+msgid "Selecteer maand"
+msgstr ""
+
+msgid "Ga naar"
+msgstr ""
+
+msgid "Vorige"
+msgstr ""
+
+msgid "Volgende"
+msgstr ""
+
+msgid "Lettertype (font-family)"
+msgstr ""
+
+msgid "Bijv. Arial, sans-serif of laat leeg voor standaard"
+msgstr ""
+
+msgid "Printen"
+msgstr ""
+
+msgid "E-mailen"
+msgstr ""
+
+msgid "Calculator oriëntatie"
+msgstr ""
+
+msgid "Verticaal (standaard - invoer links, resultaten rechts)"
+msgstr ""
+
+msgid "Horizontaal (invoer boven, resultaten onder)"
+msgstr ""

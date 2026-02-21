@@ -1,0 +1,1390 @@
+{
+    "generated_at": "2026-02-21 09:00:29",
+    "plugin": "WordWoo.nl Hypotheek Calculator",
+    "results": {
+        "meteeninzicht-hypotheek-calculator.php": [
+            {
+                "message": "De \"Text Domain\" header in het plugin bestand komt niet overeen met de slug. Gevonden \"wordwoo-nl-hypotheek-calculator\", verwacht \"WordWoo.nl Hypotheek Calculator 1.4.2\".",
+                "code": "textdomain_mismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 6,
+                "type": "WARNING",
+                "line": 0,
+                "column": 0
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 75,
+                "column": 40
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 85,
+                "column": 40
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 86,
+                "column": 40
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 162,
+                "column": 26
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 164,
+                "column": 118
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 172,
+                "column": 36
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 173,
+                "column": 124
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 180,
+                "column": 44
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 181,
+                "column": 157
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 188,
+                "column": 41
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 190,
+                "column": 93
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 191,
+                "column": 84
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 199,
+                "column": 36
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 201,
+                "column": 139
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 208,
+                "column": 45
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 211,
+                "column": 71
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 212,
+                "column": 79
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 213,
+                "column": 73
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 222,
+                "column": 28
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 224,
+                "column": 114
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 231,
+                "column": 31
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 239,
+                "column": 50
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 247,
+                "column": 47
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 255,
+                "column": 41
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 263,
+                "column": 52
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 271,
+                "column": 57
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 279,
+                "column": 48
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 282,
+                "column": 155
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 290,
+                "column": 27
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 292,
+                "column": 159
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 298,
+                "column": 61
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 299,
+                "column": 67
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 300,
+                "column": 46
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 301,
+                "column": 59
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 302,
+                "column": 38
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 303,
+                "column": 35
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 304,
+                "column": 59
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 305,
+                "column": 65
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 306,
+                "column": 53
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 389,
+                "column": 39
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 467,
+                "column": 65
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 468,
+                "column": 69
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 469,
+                "column": 99
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 470,
+                "column": 107
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 471,
+                "column": 82
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 475,
+                "column": 58
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 488,
+                "column": 40
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 495,
+                "column": 40
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 500,
+                "column": 62
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 502,
+                "column": 171
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 504,
+                "column": 54
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 509,
+                "column": 69
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 513,
+                "column": 62
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 518,
+                "column": 95
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 536,
+                "column": 70
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 538,
+                "column": 122
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 539,
+                "column": 122
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 540,
+                "column": 107
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 543,
+                "column": 47
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 546,
+                "column": 47
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 549,
+                "column": 60
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 551,
+                "column": 58
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 551,
+                "column": 130
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 584,
+                "column": 43
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 614,
+                "column": 52
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 615,
+                "column": 52
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 616,
+                "column": 66
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 617,
+                "column": 48
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 618,
+                "column": 43
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 619,
+                "column": 62
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 620,
+                "column": 64
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 621,
+                "column": 44
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 623,
+                "column": 63
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 624,
+                "column": 66
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 625,
+                "column": 57
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 626,
+                "column": 55
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 627,
+                "column": 66
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 628,
+                "column": 45
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 629,
+                "column": 60
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 630,
+                "column": 186
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 631,
+                "column": 53
+            }
+        ],
+        "templates/calculator.php": [
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 77,
+                "column": 67
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 82,
+                "column": 25
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 91,
+                "column": 83
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 92,
+                "column": 104
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 96,
+                "column": 79
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 97,
+                "column": 113
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 101,
+                "column": 77
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 102,
+                "column": 98
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 111,
+                "column": 73
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 115,
+                "column": 70
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 119,
+                "column": 118
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 125,
+                "column": 113
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 130,
+                "column": 70
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 134,
+                "column": 117
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 140,
+                "column": 112
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 145,
+                "column": 68
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 149,
+                "column": 167
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 155,
+                "column": 132
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 158,
+                "column": 127
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 162,
+                "column": 195
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 170,
+                "column": 130
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 174,
+                "column": 180
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 184,
+                "column": 71
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 188,
+                "column": 136
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 195,
+                "column": 162
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 196,
+                "column": 170
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 197,
+                "column": 164
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 199,
+                "column": 134
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 202,
+                "column": 109
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 208,
+                "column": 76
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 210,
+                "column": 143
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 215,
+                "column": 66
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 219,
+                "column": 67
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 225,
+                "column": 70
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 228,
+                "column": 127
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 230,
+                "column": 94
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 233,
+                "column": 95
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 235,
+                "column": 110
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 239,
+                "column": 139
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 242,
+                "column": 83
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 243,
+                "column": 84
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 244,
+                "column": 90
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 245,
+                "column": 88
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 246,
+                "column": 84
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 247,
+                "column": 99
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 248,
+                "column": 96
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 249,
+                "column": 96
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 251,
+                "column": 87
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 259,
+                "column": 134
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 261,
+                "column": 127
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 266,
+                "column": 66
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 270,
+                "column": 67
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 280,
+                "column": 103
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 282,
+                "column": 107
+            },
+            {
+                "message": "A function call to esc_html__() with texts containing placeholders was found, but was not accompanied by a \"translators:\" comment on the line above to clarify the meaning of the placeholders.",
+                "code": "WordPress.WP.I18n.MissingTranslatorsComment",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/#descriptions",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 302,
+                "column": 21
+            },
+            {
+                "message": "Mismatched text domain. Expected 'WordWoo.nl Hypotheek Calculator 1.4.2' but got 'wordwoo-nl-hypotheek-calculator'.",
+                "code": "WordPress.WP.I18n.TextDomainMismatch",
+                "link": null,
+                "docs": "https://developer.wordpress.org/plugins/internationalization/how-to-internationalize-your-plugin/",
+                "severity": 5,
+                "type": "ERROR",
+                "line": 302,
+                "column": 79
+            }
+        ]
+    }
+}
